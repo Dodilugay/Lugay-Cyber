@@ -1,0 +1,7 @@
+{
+  "name": "LUGAY CYBER CORE v3.2",
+  "description": "Professional hacker-grade OSINT (Open Source Intelligence) terminal for high-level digital recon, spatial tracking, and cybersecurity intelligence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

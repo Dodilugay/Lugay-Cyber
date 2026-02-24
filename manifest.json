@@ -1,0 +1,18 @@
+{
+  "short_name": "LUGAY_CORE",
+  "name": "LUGAY CYBER CORE v3.0",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2092/2092663.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "background_color": "#000000",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#00ff41",
+  "orientation": "portrait"
+}
